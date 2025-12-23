@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+env/
+venv/
+ENV/
+.venv
+
+# Environment Variables
+.env
+.env.local
+*.env
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS-specific
+.DS_Store
+Thumbs.db
+*.log
+
+# Vector Stores and Databases
+*.db
+*.sqlite
+*.sqlite3
+faiss_index/
+chroma_db/
+vector_store/
+*.index
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# Model files (if large)
+*.bin
+*.safetensors
+models/
